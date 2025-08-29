@@ -1,0 +1,21 @@
+  <style>
+    .p1{background-color:rgb(110,88,1);
+    height:80px;
+text-align:center;
+font-size:50px}
+.link{
+  background-color:green;
+  text-align:center;
+  font-size:32px;
+  color:white;
+  margin-left:50;
+  margin-right:50;
+}
+  </style>
+  {% include "base.html" %} 
+{% include "header.html" %}   
+{%  block content %}
+<p class="p1">اهلا وسهلا بك في المدرسه الحديثه للتميز الاكاديمي والتألق</p>
+<a href="{%  url 'Show' %}" class="link">لعرض جميع الطلاب اضغط هنا </a>
+{%   endblock content %}
+{%  include "footer.html" %}

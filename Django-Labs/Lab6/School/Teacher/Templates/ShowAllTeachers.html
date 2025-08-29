@@ -1,0 +1,40 @@
+<style>
+td a{
+    background-color:rgb(130,66,220);
+    font-size:30px;
+    font-wight:bold;
+    color:black;
+}
+table{
+    margin-left:50px;
+    margin-right:300px;
+}
+</style>
+{% include 'base.html' %}
+{%  include 'header.html'  %}
+ {% block  content %}
+ <h1>جميع المعلمين :</h1>
+ <table border="2">
+    <tr>
+        <th>الاسم</th>
+        <th>العمر</th>
+        <th>الراتب</th>
+        <th>الجنس</th>
+<th colspan="2">التحكم</th>
+    </tr>
+
+     {% for ob in st %}
+     <tr>
+     <td>{{ob.name}}</td>
+     <td>{{ob.age}}</td>
+     <td>{{ob.salery}}</td>
+     <td>{{ob.gender}}</td>
+     <td><a href="#">حذف</a></td>
+    <td><a href="#">تعديل</a></td>
+     </tr>
+     
+     {% endfor %} 
+ 
+ </table>
+{% endblock content  %} 
+{% include 'footer.html' %}

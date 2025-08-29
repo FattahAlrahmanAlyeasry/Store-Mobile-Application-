@@ -1,0 +1,44 @@
+{% include 'base.html' %}
+{% include 'header.html' %}
+{%  block content %}
+
+<h1>
+    اهلا وسهلا بك في صفحه تعديل بيانات طالب:
+</h1>
+<form method="post" action="{%  url 'Show'  %}" enctype="multipart/form-data">
+    {% csrf_token %} 
+        <label >الرقم</label>
+
+<input type="number" name="id" value="{{st.id}}" >
+    <br>
+    <hr>
+             <label >الاسم</label>
+
+    <input type="text" name="name" value="{{st.name}}">
+     <br>
+     <hr>
+         <label >العمر</label>
+
+    <input type="number" name="age" value="{{st.age}}">
+     <br>
+     <hr>
+    <label >المستوى</label>
+
+    <input type="number" name="avrage" value="{{st.level}}">
+     <br>
+     <hr>
+         <label >الجنس</label>
+
+    <input type="text" name="gender" value="{{st.gender}}">
+     <br>
+     <hr>
+      <label >الصوره</label>
+
+    <input type="image" name="image" value="{{st.image}}">
+     <br>
+     <hr>
+     
+    <input type="submit" value="تعديل" style="background-color:rgba(83, 5, 122, 1);color:white;"></botton>
+</form>
+ {%  endblock content %}
+ {% include 'footer.html' %}

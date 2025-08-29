@@ -1,0 +1,41 @@
+<style>
+    nav{height:110px;}
+nav,ul {
+display:flex;
+background-color:rgba(87, 65, 4, 1);
+padding:30px;
+border-radiuse:white solid 5px;
+    list-style-type:none;
+}
+ul li {
+    justifiy-content:space-around;
+    padding:10px;
+    color:white;
+    list-style-type:none;
+
+}
+nav ul li a{
+    margin:80px;
+font-size:32px;
+justifiey-content:space-around;
+color:white;
+list-style-type:none;
+}
+</style>
+
+<nav>
+    <ul>
+        <li>
+            <a href="{% url 'index'  %}">الرئيسية</a>
+        </li>
+         <li>
+            <a href="{% url 'index'  %}">تواصل معنا</a>
+        </li>
+         <li>
+            <a href="{% url 'index'  %}">الخدمات</a>
+        </li>
+         <li>
+            <a href="{% url 'index'  %}">من نحن</a>
+        </li>
+    </ul>
+</nav>
